@@ -1,0 +1,5 @@
+*.exe
+*.csv
+Invoice_*.txt
+AI Chat History/
+ollama_*.json
